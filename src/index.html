@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Story Map - Aplikasi berbagi cerita perjalanan dengan peta interaktif">
+    <meta name="theme-color" content="#3b82f6" />
+    
+    <!-- PWA Manifest -->
+    <link rel="manifest" href="/manifest.json" />
+    
+    <!-- Icons -->
+    <link rel="shortcut icon" href="/favicon.png" />
+    <link rel="apple-touch-icon" href="/images/logo.png">
+    
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="/styles/styles.css" />
+    
+    <title>Story Map</title>
+  </head>
+  <body>
+    <!-- SKIP LINK - Untuk aksesibilitas keyboard -->
+    <a href="#main-content" class="skip-link">Langsung ke konten utama</a>
+    
+    <header>
+      <div class="main-header container">
+        <a class="brand-name" href="#/" aria-label="Story Map - Beranda">Story Map</a>
+
+        <nav id="navigation-drawer" class="navigation-drawer" aria-label="Navigasi utama">
+          <ul id="nav-list" class="nav-list">
+            <li><a href="#/" aria-label="Beranda">Beranda</a></li>
+            <li><a href="#/about" aria-label="Tentang Kami">Tentang</a></li>
+            <li><a href="#/stories/add" aria-label="Tambah Cerita Baru">Tambah Cerita</a></li>
+            <li><a href="#/login" aria-label="Masuk ke Akun">Masuk</a></li>
+          </ul>
+        </nav>
+
+        <button id="drawer-button" class="drawer-button" aria-label="Toggle menu" aria-expanded="false" aria-controls="navigation-drawer">☰</button>
+      </div>
+    </header>
+
+    <!-- MAIN CONTENT - Akan diisi secara dinamis oleh SPA -->
+    <main id="main-content" class="main-content" tabindex="-1">
+      <!-- Konten akan di-load secara dinamis oleh SPA -->
+    </main>
+
+    <footer class="main-footer" aria-label="Footer">
+      <div class="container">
+        <p>&copy; 2024 Story Map. All rights reserved.</p>
+        <p>Berbagi cerita perjalanan Anda dengan dunia.</p>
+      </div>
+    </footer>
+
+    <!-- Leaflet JS -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+    <!-- Install Prompt -->
+    <div id="install-prompt" class="install-prompt" hidden>
+      <div class="install-content">
+        <p>Pasang Story Map di perangkat Anda untuk pengalaman yang lebih baik!</p>
+        <button id="install-button" class="install-button">Pasang Aplikasi</button>
+        <button id="cancel-install" class="cancel-button">Nanti Saja</button>
+      </div>
+    </div>
+
+    <script type="module" src="/scripts/index.js"></script>
+  </body>
+</html>
