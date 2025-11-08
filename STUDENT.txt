@@ -1,2 +1,2 @@
-APP_URL=<url_aplikasi>
-MAP_SERVICE_API_KEY=<api_key>
+APP_URL=<https://nashwalive-star.github.io/story-map/>
+MAP_SERVICE_API_KEY=<not_required>
